@@ -1,0 +1,93 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap');
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+
+body {
+  background: linear-gradient(135deg, #050c1a, #000428, #004e92);
+  color: #ffffff;
+  padding: 40px;
+}
+
+.title {
+  text-align: center;
+  font-size: 42px;
+  color: #00eaff;
+  margin-bottom: 20px;
+}
+
+.logo {
+  display: block;
+  margin: 0 auto 30px;
+  max-width: 220px;
+}
+
+.intro {
+  text-align: center;
+  max-width: 900px;
+  margin: 0 auto 40px;
+  opacity: 0.85;
+}
+
+h2 {
+  margin-top: 40px;
+  margin-bottom: 15px;
+  color: #00ff9d;
+}
+
+/* ========================= */
+/* LIST STYLES */
+/* ========================= */
+
+.list {
+  margin-left: 40px;
+  line-height: 1.8;
+  font-size: 16px;
+}
+
+.list-number {
+  list-style-type: decimal;
+}
+
+.list-alpha {
+  list-style-type: upper-alpha;
+}
+
+.list-roman {
+  list-style-type: upper-roman;
+}
+
+.list-circle {
+  list-style-type: circle;
+}
+
+.list-dot {
+  list-style-type: disc;
+}
+
+.list li {
+  margin-bottom: 10px;
+  color: #e0f7ff;
+}
+
+.list li::marker {
+  color: #00eaff;
+  font-weight: bold;
+}
+
+.list li:hover {
+  color: #00ff9d;
+  transition: 0.3s;
+}
+
+/* Footer */
+footer {
+  text-align: center;
+  margin-top: 60px;
+  font-size: 14px;
+  opacity: 0.6;
+}
